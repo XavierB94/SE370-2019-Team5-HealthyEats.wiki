@@ -1,4 +1,4 @@
-Meeting Objectives:
+# Meeting Objectives:
 •	Reflect lessons learn from previous sprint (positive and things to develop).
 •	Review sprint items status.
 •	Plan for the next sprint and determine
